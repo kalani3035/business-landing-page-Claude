@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "notebox",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/charlamcdevitt/Documents/business:landing:page-Claude/notebox-landing",
+      "port": 3000
+    }
+  ]
+}
